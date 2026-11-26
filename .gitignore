@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+b2g_exact_bb
+b2g_hs
+b2g_v3_polish
+*.o
